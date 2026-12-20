@@ -1,0 +1,6 @@
+{
+  "name": "ZEUS Barbershop",
+  "description": "Барбершоп в Душанбе (пр. Саади Шерози, 11/2): мужские и детские стрижки, оформление бороды, SPA для головы и удобная онлайн-запись.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
